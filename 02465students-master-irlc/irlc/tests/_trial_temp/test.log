@@ -1,0 +1,2 @@
+2023-04-05 13:50:33+0200 [-] Log opened.
+2023-04-05 13:50:34+0200 [-] /home/tuhe/.local/lib/python3.10/site-packages/gym/utils/passive_env_checker.py:233: builtins.DeprecationWarning: `np.bool8` is a deprecated alias for `np.bool_`.  (Deprecated NumPy 1.24)
